@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>先想隊名 | 獨立影視 X 企劃團隊</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&family=Orbitron:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #0A0A0A;
+        }
+        .font-orbitron {
+            font-family: 'Orbitron', sans-serif;
+        }
+        /* 酸性風格霓虹光暈效果 */
+        .neon-border-green {
+            box-shadow: 0 0 15px rgba(34, 197, 94, 0.5);
+        }
+        .neon-text-pink {
+            text-shadow: 0 0 10px rgba(236, 72, 153, 0.8);
+        }
+    </style>
+</head>
+<body class="text-white selection:bg-green-400 selection:text-black overflow-x-hidden">
+
+    <!-- 導覽列 -->
+    <nav class="fixed top-0 left-0 w-full bg-black/80 backdrop-blur-md z-50 border-b border-blue-500/30 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-black font-orbitron tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-green-400 to-blue-500 hover:opacity-80 transition">
+                先想隊名<span class="text-pink-500">.</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-sm font-bold tracking-widest">
+                <a href="#about" class="hover:text-green-400 transition-colors duration-200">關於我們</a>
+                <a href="#portfolio" class="hover:text-blue-400 transition-colors duration-200">作品集</a>
+                <a href="#menu" class="hover:text-pink-400 transition-colors duration-200">服務菜單</a>
+                <a href="#contact" class="hover:text-green-400 transition-colors duration-200">聯絡我們</a>
+            </div>
+            <div class="md:hidden flex items-center">
+                <button class="text-green-400 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主視覺區 -->
+    <section class="min-h-screen flex flex-col justify-center items-center text-center relative px-6 pt-20 overflow-hidden bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-950/40 via-neutral-950 to-neutral-950">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-1/4 left-0 w-full h-[1px] bg-green-400 transform -rotate-12"></div>
+            <div class="absolute top-2/3 left-0 w-full h-[1px] bg-pink-500 transform rotate-6"></div>
+        </div>
+        
+        <div class="z-10 max-w-4xl">
+            <p class="text-xs md:text-sm tracking-[0.5em] text-blue-400 font-bold uppercase mb-4 font-orbitron">Independent Production & PR Team</p>
+            <h1 class="text-5xl md:text-8xl font-black tracking-tight leading-none mb-6">
+                先想隊名
+            </h1>
+            <p class="text-base md:text-xl text-neutral-400 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                由四位青年組成的獨立 <span class="text-green-400 font-bold">影視 X 企劃</span> 團隊。<br class="hidden sm:inline">
+                打破常規框架，專注於品牌提案、影像敘事與視覺實驗。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#portfolio" class="bg-green-400 text-black font-bold px-8 py-3 rounded-none border border-green-400 hover:bg-transparent hover:text-green-400 transition-all duration-300 tracking-widest neon-border-green">
+                    瀏覽作品集
+                </a>
+                <a href="#contact" class="border border-blue-500 text-blue-400 font-bold px-8 py-3 rounded-none hover:bg-blue-500/10 transition-all duration-300 tracking-widest">
+                    與我們合作
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 關於我們區 -->
+    <section id="about" class="py-24 px-6 max-w-7xl mx-auto border-t border-neutral-900">
+        <div class="grid lg:grid-cols-3 gap-12 items-start">
+            <!-- 左側：標題與說明 -->
+            <div class="lg:col-span-1">
+                <h2 class="text-4xl md:text-5xl font-extrabold uppercase tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-pink-500 to-yellow-400">
+                    About Us / 關於我們
+                </h2>
+                <p class="text-neutral-400 mt-6 leading-relaxed max-w-prose">
+                    你想要的我們都有，但⋯等一下！我們 <span class="text-pink-500 font-bold underline decoration-wavy">先想隊名</span>——
+                </p>
+                <p class="text-sm text-neutral-500 mt-4">
+                    由四位青年組成的獨立影視 X 企劃團隊，專注於品牌提案、影像敘事與視覺實驗。以下為我們的核心能力與代表人物。
+                </p>
+            </div>
+
+            <!-- 右側：成員卡片（兩欄網格） -->
+            <div class="lg:col-span-2 grid sm:grid-cols-2 gap-6">
+                <!-- Card 1 -->
+                <article class="bg-neutral-900 border border-neutral-800 rounded-lg p-6 flex flex-col h-full shadow-sm hover:shadow-lg transition">
+                    <div class="h-1 w-full rounded-t-sm bg-green-400 mb-4"></div>
+                    <a href="#" class="block overflow-hidden rounded-md">
+                        <div class="w-full h-56 md:h-72 lg:h-80 bg-neutral-800 overflow-hidden rounded-md">
+                            <img src="assets/IMG_20260109_141915_289.webp" alt="組員 A 照片" class="w-full h-full object-cover">
+                        </div>
+                    </a>
+                    <div class="mt-4">
+                        <h3 class="text-lg md:text-xl font-bold text-white">楊承翰</h3>
+                        <div class="text-sm font-semibold text-blue-400 mt-1">影音攝影 / 導演</div>
+                        <p class="text-sm text-neutral-400 mt-3">擅長動態影像敘事與鏡頭調度，用光影捕捉故事最純粹的張力。</p>
+                    </div>
+                    <div class="mt-6 text-xs text-neutral-500">Core Strength</div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="bg-neutral-900 border border-neutral-800 rounded-lg p-6 flex flex-col h-full shadow-sm hover:shadow-lg transition">
+                    <div class="h-1 w-full rounded-t-sm bg-blue-500 mb-4"></div>
+                    <a href="#" class="block overflow-hidden rounded-md">
+                        <div class="w-full h-56 md:h-72 lg:h-80 bg-neutral-800 overflow-hidden rounded-md">
+                            <img src="assets/IMG_3057.jpg" alt="組員 B 照片" class="w-full h-full object-cover">
+                        </div>
+                    </a>
+                    <div class="mt-4">
+                        <h3 class="text-lg md:text-xl font-bold text-white">張榴圃</h3>
+                        <div class="text-sm font-semibold text-pink-500 mt-1">企劃經理</div>
+                        <p class="text-sm text-neutral-400 mt-3">負責點子發想、規劃團隊方向、分配任務並搞定執行。</p>
+                    </div>
+                    <div class="mt-6 text-xs text-neutral-500">Core Strength</div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="bg-neutral-900 border border-neutral-800 rounded-lg p-6 flex flex-col h-full shadow-sm hover:shadow-lg transition">
+                    <div class="h-1 w-full rounded-t-sm bg-pink-500 mb-4"></div>
+                    <a href="#" class="block overflow-hidden rounded-md">
+                        <div class="w-full h-56 md:h-72 lg:h-80 bg-neutral-800 overflow-hidden rounded-md">
+                            <img src="assets/984AA9D0-B70C-49D9-BA23-51481F2ED764.jpg" alt="組員 C 照片" class="w-full h-full object-cover">
+                        </div>
+                    </a>
+                    <div class="mt-4">
+                        <h3 class="text-lg md:text-xl font-bold text-white">李云云</h3>
+                        <div class="text-sm font-semibold text-green-400 mt-1">創意總監</div>
+                        <p class="text-sm text-neutral-400 mt-3">團隊中的創意與整合角色，負責美編排版、文字梳理與拍攝發想。</p>
+                    </div>
+                    <div class="mt-6 text-xs text-neutral-500">Core Strength</div>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="bg-neutral-900 border border-neutral-800 rounded-lg p-6 flex flex-col h-full shadow-sm hover:shadow-lg transition">
+                    <div class="h-1 w-full rounded-t-sm bg-white mb-4"></div>
+                    <a href="#" class="block overflow-hidden rounded-md">
+                        <div class="w-full h-56 md:h-72 lg:h-80 bg-neutral-800 overflow-hidden rounded-md">
+                            <img src="assets/A96E180A-8202-41A4-BFBE-A2135B2CBE34.jpg" alt="組員 D 照片" class="w-full h-full object-cover">
+                        </div>
+                    </a>
+                    <div class="mt-4">
+                        <h3 class="text-lg md:text-xl font-bold text-white">蔡沛吟</h3>
+                        <div class="text-sm font-semibold text-blue-400 mt-1">剪輯助理</div>
+                        <p class="text-sm text-neutral-400 mt-3">負責素材管理、初剪與粗剪定位，並確保後製流程順暢執行。</p>
+                    </div>
+                    <div class="mt-6 text-xs text-neutral-500">Core Strength</div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 作品集區 -->
+    <section id="portfolio" class="py-24 bg-neutral-950 px-6 border-t border-neutral-900">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center md:text-left mb-16">
+                <h2 class="text-3xl md:text-5xl font-black uppercase tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-green-400">
+                    Portfolio / 作品集
+                </h2>
+                <p class="text-neutral-400 mt-4 text-sm md:text-base">精選我們在學期間與外界合作的影像、設計與品牌提案作品。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- 作品 1 -->
+                <div class="group relative overflow-hidden bg-neutral-900 border border-neutral-800">
+                    <a href="https://www.instagram.com/reel/DPWgIk5kxF5/?igsh=MXd0Y21qZG9wbHo2bg%3D%3D" target="_blank" rel="noopener noreferrer" class="block overflow-hidden group-hover:scale-105 transition duration-500">
+                        <img src="assets/活動紀錄.png" alt="活動紀錄 預覽" class="w-full aspect-video object-cover">
+                    </a>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-pink-500 uppercase tracking-widest">Event Coverage</span>
+                        <h4 class="text-lg font-bold mt-2 mb-2">
+                            <a href="https://www.instagram.com/reel/DPWgIk5kxF5/?igsh=MXd0Y21qZG9wbHo2bg%3D%3D" target="_blank" rel="noopener noreferrer" class="text-inherit hover:underline">
+                                活動紀錄
+                            </a>
+                        </h4>
+                        <p class="text-sm text-neutral-400">現場活動紀錄與採訪剪輯，捕捉真實瞬間與氛圍，並進行後期整理呈現。</p>
+                    </div>
+                </div>
+
+                <!-- 作品 2 (YouTube) -->
+                <div class="group relative overflow-hidden bg-neutral-900 border border-neutral-800">
+                    <a href="https://www.youtube.com/watch?v=PsNcCudfZhI" target="_blank" rel="noopener noreferrer" class="block overflow-hidden group-hover:scale-105 transition duration-500">
+                        <picture>
+                            <source srcset="https://img.youtube.com/vi/PsNcCudfZhI/maxresdefault.jpg" type="image/jpeg">
+                            <img src="https://img.youtube.com/vi/PsNcCudfZhI/hqdefault.jpg" alt="短片《直到最後》預覽" class="w-full aspect-video object-cover">
+                        </picture>
+                    </a>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-green-400 uppercase tracking-widest">Video Production</span>
+                        <h4 class="text-lg font-bold mt-2 mb-2">
+                            <a href="https://www.youtube.com/watch?v=PsNcCudfZhI" target="_blank" rel="noopener noreferrer" class="text-inherit hover:underline">
+                                短片創作 《直到最後》
+                            </a>
+                        </h4>
+                        <p class="text-sm text-neutral-400">擔任完整影音編導、場記與後期剪輯的敘事短片。</p>
+                    </div>
+                </div>
+
+                <!-- 作品 3 -->
+                <div class="group relative overflow-hidden bg-neutral-900 border border-neutral-800">
+                    <a href="https://canva.link/7dc9oownt0wr3xo" target="_blank" rel="noopener noreferrer" class="block overflow-hidden group-hover:scale-105 transition duration-500">
+                        <img src="assets/螢幕擷取畫面 2026-05-28 201954.jpg" alt="知名串流平台 品牌分析 預覽" class="w-full aspect-video object-cover">
+                    </a>
+                    <div class="p-6">
+                        <span class="text-xs font-bold text-blue-400 uppercase tracking-widest">PR Strategy</span>
+                        <h4 class="text-lg font-bold mt-2 mb-2">
+                            <a href="https://canva.link/7dc9oownt0wr3xo" target="_blank" rel="noopener noreferrer" class="text-inherit hover:underline">
+                                知名串流平台品牌分析與策略提案
+                            </a>
+                        </h4>
+                        <p class="text-sm text-neutral-400">針對當前市場痛點進行的大型品牌公關與行銷企劃案。</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 服務菜單區 -->
+    <section id="menu" class="py-24 px-6 max-w-7xl mx-auto border-t border-neutral-900">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-5xl font-black uppercase tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-green-400 via-blue-500 to-pink-500">
+                Our Menu / 服務菜單
+            </h2>
+            <p class="text-neutral-400 mt-4 text-sm md:text-base">我們提供透明、高效的模組化專業服務，滿足你的各種創意需求。</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <!-- 菜單 1 -->
+            <div class="bg-neutral-900 p-8 border border-neutral-800 flex flex-col justify-between hover:border-pink-500 transition duration-300">
+                <div>
+                    <h3 class="text-2xl font-black text-pink-500 mb-2">平面設計</h3>
+                    <p class="text-xs text-neutral-500 tracking-widest uppercase mb-6">Graphic Design Package</p>
+                    <ul class="space-y-4 text-sm text-neutral-300">
+                        <li class="flex items-center"><span class="text-pink-500 mr-2">✓</span> 品牌主視覺與海報設計</li>
+                        <li class="flex items-center"><span class="text-pink-500 mr-2">✓</span> 社群媒體貼文視覺規劃</li>
+                        <li class="flex items-center"><span class="text-pink-500 mr-2">✓</span> 書籍/專刊排版與印刷洽談</li>
+                    </ul>
+                </div>
+                <div class="mt-8 pt-6 border-t border-neutral-800 text-right">
+                    <span class="text-xs text-neutral-500 block">價格範圍</span>
+                    <span class="text-2xl font-black font-orbitron text-white">NT$ 8,000+</span>
+                </div>
+            </div>
+
+            <!-- 菜單 2 -->
+            <div class="bg-neutral-900 p-8 border border-neutral-800 flex flex-col justify-between hover:border-green-400 transition duration-300">
+                <div>
+                    <h3 class="text-2xl font-black text-green-400 mb-2">影音攝影</h3>
+                    <p class="text-xs text-neutral-500 tracking-widest uppercase mb-6">Video & Photo Shoot</p>
+                    <ul class="space-y-4 text-sm text-neutral-300">
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> 商業短影音 / Reels / TikTok 企劃與拍攝</li>
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> 活動動態紀錄與後期剪輯</li>
+                        <li class="flex items-center"><span class="text-green-400 mr-2">✓</span> 人像靜態攝影 / 劇照側拍</li>
+                    </ul>
+                </div>
+                <div class="mt-8 pt-6 border-t border-neutral-800 text-right">
+                    <span class="text-xs text-neutral-500 block">價格範圍</span>
+                    <span class="text-2xl font-black font-orbitron text-white">NT$ 15,000+</span>
+                </div>
+            </div>
+
+            <!-- 菜單 3 -->
+            <div class="bg-neutral-900 p-8 border border-neutral-800 flex flex-col justify-between hover:border-blue-500 transition duration-300">
+                <div>
+                    <h3 class="text-2xl font-black text-blue-400 mb-2">企劃案</h3>
+                    <p class="text-xs text-neutral-500 tracking-widest uppercase mb-6">PR & Strategy Proposal</p>
+                    <ul class="space-y-4 text-sm text-neutral-300">
+                        <li class="flex items-center"><span class="text-blue-400 mr-2">✓</span> 品牌定位與競爭對手分析</li>
+                        <li class="flex items-center"><span class="text-blue-400 mr-2">✓</span> 公關危機處理策略與媒體切角</li>
+                        <li class="flex items-center"><span class="text-blue-400 mr-2">✓</span> 完整行銷整合提案書</li>
+                    </ul>
+                </div>
+                <div class="mt-8 pt-6 border-t border-neutral-800 text-right">
+                    <span class="text-xs text-neutral-500 block">價格範圍</span>
+                    <span class="text-2xl font-black font-orbitron text-white">NT$ 12,000+</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 聯絡我們區 -->
+    <section id="contact" class="py-24 bg-neutral-950 px-6 border-t border-neutral-900 relative">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-black uppercase tracking-wider text-white">
+                    Contact / 聯絡我們
+                </h2>
+                <p class="text-neutral-400 mt-4 text-sm md:text-base">無論是校友老師指導，或是業界專案委託，歡迎隨時與我們連線。</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="space-y-8 flex flex-col justify-center">
+                    <div>
+                        <h4 class="text-xs uppercase font-bold tracking-widest text-green-400 mb-2">Location</h4>
+                        <p class="text-lg text-neutral-200">台北市文山區木柵路一段111號<br><span class="text-sm text-neutral-500">(世新大學公廣系辦公室轉交 / 意象空間)</span></p>
+                    </div>
+                    <div>
+                        <h4 class="text-xs uppercase font-bold tracking-widest text-blue-400 mb-2">Phone & Mail</h4>
+                        <p class="text-lg text-neutral-200">02-2236-8225</p>
+                        <p class="text-lg text-neutral-200 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-pink-500 font-bold">contact@firstthinktitle.com</p>
+                    </div>
+                    <div>
+                        <h4 class="text-xs uppercase font-bold tracking-widest text-pink-500 mb-2">Available Hours</h4>
+                        <p class="text-lg text-neutral-200">週一至週五 09:00 - 18:00</p>
+                    </div>
+                </div>
+
+                <div class="bg-neutral-900 p-6 border border-neutral-800">
+                    <form class="space-y-4">
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-neutral-400 mb-2">稱呼 / Name</label>
+                            <input type="text" class="w-full bg-neutral-950 border border-neutral-800 p-3 text-sm focus:outline-none focus:border-green-400 text-white" placeholder="老師/校友/貴司稱呼">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-neutral-400 mb-2">電子信箱 / Email</label>
+                            <input type="email" class="w-full bg-neutral-950 border border-neutral-800 p-3 text-sm focus:outline-none focus:border-blue-400 text-white" placeholder="your@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-neutral-400 mb-2">需求簡述 / Message</label>
+                            <textarea rows="3" class="w-full bg-neutral-950 border border-neutral-800 p-3 text-sm focus:outline-none focus:border-pink-500 text-white" placeholder="想對我們說的話或委託項目..."></textarea>
+                        </div>
+                        <button type="button" class="w-full bg-white text-black font-bold p-3 text-sm hover:bg-green-400 hover:text-black transition duration-300 tracking-widest">
+                            發送訊號
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="py-8 bg-black border-t border-neutral-900 px-6 text-center text-sm text-neutral-600">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 先想隊名. All Rights Reserved.</p>
+            <div class="flex space-x-6">
+                <a href="#" class="hover:text-pink-500 transition-colors">Instagram</a>
+                <a href="#" class="hover:text-blue-500 transition-colors">Facebook</a>
+                <a href="#" class="hover:text-green-400 transition-colors">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
